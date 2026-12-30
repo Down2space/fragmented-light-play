@@ -2,7 +2,7 @@
 
 A little space game about relighting the stars. For Android phones.
 
-## [Download the game](https://github.com/Down2space/fragmented-light-play/releases/latest/download/FragmentedLight.apk)
+## [Download the game](https://github.com/Down2space/fragmented-light-play/raw/main/FragmentedLight.apk)
 
 1. Tap the link above on your phone.
 2. Open the downloaded file. If your phone asks, allow apps from this source.
